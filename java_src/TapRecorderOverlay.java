@@ -96,7 +96,7 @@ public final class TapRecorderOverlay {
                 FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
 
         TextView info = new TextView(app);
-        info.setText("用手指依次点击屏幕选择 4 个位置（" + count + "/4）点满 4 个后自动保存");
+        info.setText("用手指依次点击屏幕选择 4 个位置（" + count + "/4）\\n点满 4 个后自动保存");
         info.setTextSize(16);
         info.setTextColor(Color.WHITE);
         info.setGravity(Gravity.CENTER);

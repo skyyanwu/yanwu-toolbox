@@ -20,7 +20,8 @@ import rikka.shizuku.Shizuku;
  * 虚拟键盘桥（基于开源项目 Skytasker 的 uhid 方案移植）。
  * <p>
  * 通过 Shizuku 以 shell 身份启动 libvkbd.so 守护进程，该进程用 /dev/uhid
- * 创建虚拟物理键盘与虚拟鼠标，游戏会认为处于键盘模式。
+ * 创建虚拟物理键盘与虚拟鼠标，游戏会认为处于键盘模式
+ * （《光·遇》可借此在不影响蜡烛的情况下调出任务面板）。
  * <p>
  * v1.7.11 起 vkbd 改用逐行文本协议，支持任意修饰键 + 任意 HID usage 组合：
  * <pre>
@@ -28,7 +29,6 @@ import rikka.shizuku.Shizuku;
  *   D,mods,usage[,usage...]           按下不释放
  *   U                                释放全部
  *   M,btn,hold_ms                    鼠标按键
- *   B,btn                            鼠标按键按下不释放
  * </pre>
  * mods 位：1=左Ctrl 2=左Shift 4=左Alt 8=左GUI。
  */
