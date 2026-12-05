@@ -6,8 +6,8 @@
 包名 `com.example.networktoggler`，当前版本 **1.7.14**（versionCode 35），
 minSdk 21 / targetSdk 33，只带 `arm64-v8a`，**不需要 root**。
 
-> 版本沿革：从最早的 1.7.5 到现在这个 1.7.14，每个版本都是本人自己写的——1.7.5 同样是本项目的早期版本，
-> 不是别人的包。本仓库收录的是**全部新增/重写的 Java 源码**、虚拟键盘的 native 源码，以及成品 APK。
+> 本项目由作者本人独立开发并持续迭代，当前版本 1.7.14。仓库收录应用的 **Java 源码**、
+> 虚拟键盘的 native 源码，以及成品 APK。
 
 ## 功能
 
@@ -50,7 +50,7 @@ minSdk 21 / targetSdk 33，只带 `arm64-v8a`，**不需要 root**。
 ## 目录
 
 ```
-java_src/                     全部新增/重写的 Java 源码
+java_src/                     Java 源码
   GestureConfig.java          动作注册表、手势映射、按键快照与四种注入方式
   GestureSettingsActivity.java 设置页（功能映射 / 按键注入 / 悬浮窗外观 / Shizuku）
   FloatingButtonService.java  悬浮窗服务：手势判定、拖动吸边、图标与断网外观
@@ -82,9 +82,9 @@ H                                         心跳
 
 ## 构建
 
-本仓库只含源码，不含完整的 apktool 工程与签名密钥。要从 1.7.5 基线包装配出当前版本：
+本仓库只含源码，不含完整的 apktool 工程与签名密钥。装配当前版本的步骤如下：
 
-1. 用 apktool 反编译 1.7.5 基线包（也是本项目的早期版本）得到 `decoded/`
+1. 用 apktool 反编译基线安装包得到 `decoded/`（基线包不在本仓库内）
 2. 编译 Java（classpath 为 android.jar + 存根 + Shizuku 三个 jar）：
    ```bash
    javac -source 8 -target 8 -encoding UTF-8 -classpath \
@@ -110,4 +110,4 @@ aarch64-linux-android21-clang -O2 -fPIE -pie -Wl,-z,max-page-size=16384 \
 
 - 只支持 `arm64-v8a`，需要 Android 8.0+；Shizuku 相关功能需要已激活的 Shizuku 服务
 - 仓库不含签名密钥，自行编译的包请用你自己的 keystore 签名
-- 本项目从 1.7.5 到 1.7.14 全部为作者本人开发，版权归作者所有；代码以 MIT 协议开源
+- 本项目全部版本由作者本人开发，版权归作者所有；代码以 MIT 协议开源
