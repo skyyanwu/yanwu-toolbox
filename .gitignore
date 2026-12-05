@@ -1,0 +1,27 @@
+# 敏感文件：签名密钥永不入仓库
+*.keystore
+*.jks
+*.idsig
+
+# 构建中间产物
+*.class
+*.dex
+*.so
+*.aar
+unsigned.apk
+aligned.apk
+rebuilt.apk
+
+# 反编译工程（体积大且可再生成）
+decoded/
+orig_apk/
+apk_extracted/
+verify*/
+classes_out/
+dex_out*/
+
+# 系统 / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
